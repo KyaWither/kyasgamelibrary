@@ -5,7 +5,7 @@
    {"id": 3722330, "low": 8.99, "max": 3, "why": "Work the late shift and figure out which customers aren't human."},
    {"id": 3059070, "low": 4.79, "max": 8, "why": "Reckless journalists chasing monster photos. Try to come back with the footage."},
    {"id": 2827200, "low": 3.99, "max": 4, "why": "Lethal Company, but the monsters copy your friends' voices."},
-   {"id": 4954910, "low": 7.99, "why": "Run a scam call center together. Pairs well with Gamble With Your Friends."},
+   {"id": 3588490, "low": 2.74, "max": 4, "why": "Bluff your way through twisted tabletop games with a bunch of aliens."},
    {"id": 5175310, "max": 8, "why": "One teacher, seven kids causing problems on purpose."},
    {"id": 4656000, "low": 4.79, "max": 3, "why": "Three monkeys defuse a bomb. One can't see, one can't hear, one can't talk."},
    {"id": 2747330, "low": 7.49, "max": 4, "why": "Something is loose on an abandoned ship, and it isn't the same thing every time."},
@@ -29,7 +29,6 @@
   ]},
   {"id": "friends", "name": "More with friends", "games": [
    {"id": 548430, "low": 8.99, "why": "Four space dwarves, one cave, a lot of bugs. Loud co-op mining with your whole group."},
-   {"id": 850190, "low": 8.99, "why": "You're a goat. Your friends are goats. Nothing gets done."},
    {"id": 3618030, "low": 3.44, "why": "Birdwatching with friends."},
    {"id": 1054490, "low": 1.99, "why": "The cozy bird board game, playable online."},
    {"id": 962130, "low": 15.99, "why": "Survival co-op where you're ant-sized in a backyard."},
@@ -76,11 +75,22 @@
   ]},
   {"id": "starwars", "name": "Star Wars", "games": [
    {"id": 2842040, "low": 13.99, "why": "Open-world scoundrel life with a very good little alien sidekick."},
+   {"id": 2075800, "low": 34.99, "why": "Lead a squad through turn-based missions in the Clone Wars."},
+   {"id": 4078430, "low": 41.99, "why": "Outlaw racing in the Outer Rim, one run at a time."},
    {"id": 32370, "low": 2.49, "why": "The classic RPG, and it runs on D&D-style dice rules."},
    {"id": 208580, "low": 2.49, "why": "The darker sequel, same dice rules."},
    {"id": 6000, "low": 2.49, "why": "Lead a squad of clone commandos."},
    {"id": 32440, "low": 4.99, "why": "The first six movies in LEGO, great on a couch."},
    {"id": 32470, "low": 4.99, "why": "Command whole fleets and armies."}
+  ]},
+  {"id": "marvel", "name": "Marvel", "games": [
+   {"id": 2651280, "low": 40.19, "why": "Swing around New York as both Spider-Men."},
+   {"id": 2753970, "low": 17.99, "why": "A side-scrolling beat 'em up with a big roster of heroes, good in co-op."},
+   {"id": 249130, "low": 3.99, "why": "The LEGO one everybody loves."},
+   {"id": 647830, "low": 3.99, "why": "More LEGO heroes, pulled together from different times and places."},
+   {"id": 405310, "low": 3.99, "why": "The Avengers movies, but LEGO."},
+   {"id": 2634890, "low": 15.99, "why": "Seven arcade classics in one, mostly the old Marvel vs. Capcom fighters."},
+   {"id": 357190, "low": 4.99, "why": "Loud, fast 3v3 tag team fighting."}
   ]}
  ],
  "wishlist": {
@@ -106,7 +116,6 @@
   "2358720": {"low": 41.99, "why": "Big boss fights straight out of Journey to the West."},
   "2420660": {"low": 7.99, "why": "Short and gorgeous, about a girl and her wolf."},
   "2581950": {"low": 3.99, "why": "A little fish tank to keep with friends."},
-  "2651280": {"low": 40.19, "why": "Swing around New York as both Spider-Men."},
   "3156770": {"low": 27.99, "why": "A witch-hunting shooter with spells."},
   "3370870": {"low": 4.39},
   "3972320": {"low": 2.99},
