@@ -1,10 +1,36 @@
 {
  "sections": [
-  {"id": "friends", "name": "With friends", "games": [
+  {"id": "slop", "name": "Friend slop", "games": [
+   {"id": 3834090, "low": 6.99, "max": 6, "why": "Tiny minions breaking into a rival wizard's tower to wreck the place."},
+   {"id": 3722330, "low": 8.99, "max": 3, "why": "Work the late shift and figure out which customers aren't human."},
+   {"id": 3059070, "low": 4.79, "max": 8, "why": "Reckless journalists chasing monster photos. Try to come back with the footage."},
+   {"id": 2827200, "low": 3.99, "max": 4, "why": "Lethal Company, but the monsters copy your friends' voices."},
+   {"id": 4954910, "low": 7.99, "why": "Run a scam call center together. Pairs well with Gamble With Your Friends."},
+   {"id": 5175310, "max": 8, "why": "One teacher, seven kids causing problems on purpose."},
+   {"id": 4656000, "low": 4.79, "max": 3, "why": "Three monkeys defuse a bomb. One can't see, one can't hear, one can't talk."},
+   {"id": 2747330, "low": 7.49, "max": 4, "why": "Something is loose on an abandoned ship, and it isn't the same thing every time."},
+   {"id": 3314580, "low": 6.39, "max": 6, "why": "A raccoon squad, a stolen wagon, and all the garbage you can carry."},
+   {"id": 4244510, "low": 5.59, "max": 6, "why": "Dig down a deadly cave to rescue your lost dog."},
+   {"id": 3645890, "low": 4.99, "max": 8, "why": "Fish together to feed the lake before the lake feeds on you."},
+   {"id": 3097560, "low": 3.49, "why": "Bluffing games around a table, where losing goes badly."},
+   {"id": 3583210, "low": 4.95, "max": 4, "why": "The worst-run warehouse in the world, and you all work there."},
+   {"id": 2963880, "low": 3.95, "max": 8, "why": "Steer a submarine and collect the evidence your boss left behind."},
+   {"id": 1699480, "low": 3.99, "max": 6, "why": "Ride an elevator that wants to eat you. Keep it fed."},
+   {"id": 2708450, "low": 2.79, "max": 10, "why": "One hunter, and up to nine friends pretending to be deer."},
+   {"id": 1397390, "low": 11.99, "max": 4, "why": "Steal everything that isn't nailed down, then the nailed-down stuff."},
+   {"id": 3643170, "low": 9.09, "max": 4, "why": "Undercover aliens running a gas station and acting very normal."},
+   {"id": 3400930, "low": 3.57, "why": "A courtroom of sock puppets making terrible arguments."},
+   {"id": 3253530, "low": 0.99, "why": "Goblins looting dungeons to keep the Goblin King-Queen fed."},
+   {"id": 4312190, "low": 6.39, "max": 4, "why": "There's a giant egg in the lab. Crack it."},
+   {"id": 2870920, "low": 9.55, "why": "Rats running a medieval restaurant."},
+   {"id": 4108000, "low": 5.99, "why": "Party games where losing is very final."},
+   {"id": 1686940, "low": 4.99, "why": "Little blobs fighting with black holes and shrink rays."},
+   {"id": 2644470, "low": 5.39, "max": 8, "why": "More everyone-has-to-cooperate puzzles, up to eight."}
+  ]},
+  {"id": "friends", "name": "More with friends", "games": [
    {"id": 548430, "low": 8.99, "why": "Four space dwarves, one cave, a lot of bugs. Loud co-op mining with your whole group."},
    {"id": 850190, "low": 8.99, "why": "You're a goat. Your friends are goats. Nothing gets done."},
    {"id": 3618030, "low": 3.44, "why": "Birdwatching with friends."},
-   {"id": 3097560, "low": 3.49, "why": "Bluffing games around a table with friends, where losing goes badly."},
    {"id": 1054490, "low": 1.99, "why": "The cozy bird board game, playable online."},
    {"id": 962130, "low": 15.99, "why": "Survival co-op where you're ant-sized in a backyard."},
    {"id": 1172620, "low": 9.99, "why": "Sail a pirate ship together and argue about who steers."},

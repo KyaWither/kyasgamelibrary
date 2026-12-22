@@ -35,11 +35,12 @@ for (const p of list.values()) {
   const name = s.name.replace(/[™®©]/g, '').replace(/\s+/g, ' ').trim();
   if (ownIds.has(p.id) || ownNames.has(plain(name))) continue; // bought, or shared by family
   // the game by itself, never a bundle
-  const o = [...(s.purchase_options ?? []), s.best_purchase_option].filter((x) => x?.packageid && x.final_price_in_cents).sort((a, b) => a.final_price_in_cents - b.final_price_in_cents)[0];
+  const one = (x) => x?.packageid && x.final_price_in_cents, o = one(s.best_purchase_option) ? s.best_purchase_option : (s.purchase_options ?? []).find(one);
   const a = s.assets ?? {}, pic = a.library_capsule ?? a.library_capsule_2x ?? a.header, was = had.get(p.id);
   const price = o ? o.final_price_in_cents / 100 : null, off = o?.discount_pct ?? 0;
   const g = { id: p.id, name, in: p.in, price, full: o?.original_price_in_cents ? o.original_price_in_cents / 100 : price, off };
   if (p.why) g.why = p.why;
+  if (p.max) g.max = p.max;
   const low = Math.min(p.low ?? Infinity, was?.low ?? Infinity);
   if (Number.isFinite(low)) g.low = price ? Math.min(low, price) : low; // only when a real low is known
   const ends = off ? (o.active_discounts ?? []).map((d) => d.discount_end_date).filter(Boolean).sort()[0] : 0;
