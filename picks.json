@@ -40,6 +40,26 @@
    {"id": 1599600, "low": 1.99, "why": "Run a restaurant together and watch it all fall apart."},
    {"id": 341800, "low": 1.49, "why": "One person sees the bomb, everyone else has the manual."}
   ]},
+  {"id": "bundles", "name": "Bundles", "games": [
+   {"bundle": 14169, "why": "Both Original Sin games for less than the second one costs by itself."},
+   {"bundle": 43918, "why": "Persona 3 Reload and Persona 5 Royal together. Both are on my wishlist."},
+   {"bundle": 75428, "why": "The first two Baldur's Gates plus both Pillars of Eternity. Old school D&D."},
+   {"bundle": 34203, "why": "The whole Lara Croft reboot trilogy."},
+   {"bundle": 90293, "why": "The five newest big ones, from Origins to Shadows."},
+   {"bundle": 92937, "why": "The Borderlands story so far, side stories included."},
+   {"bundle": 48195, "why": "Three stories about bad men in nice suits."},
+   {"bundle": 1417, "why": "All three BioShocks."},
+   {"bundle": 231, "why": "Every classic Half-Life."},
+   {"bundle": 2355, "why": "The full run, from the 2000 original to Mankind Divided."},
+   {"bundle": 82671, "why": "Two loud, silly co-op games from the same people."},
+   {"bundle": 39354, "why": "All three Outlasts, if the group likes screaming."},
+   {"bundle": 2638, "why": "The Zero Escape series. The first part is on my wishlist."},
+   {"bundle": 78312, "why": "Two very pretty, very rat-filled story games."},
+   {"bundle": 94033, "why": "Two wonderfully weird platformers set inside people's heads."},
+   {"bundle": 42073, "why": "Two huge RPGs about very sincere yakuza."},
+   {"bundle": 13789, "why": "Killer high school murder mysteries, the main three and a spinoff."},
+   {"bundle": 48909, "why": "Four Star Wars games from the prequel days, pods and clones included."}
+  ]},
   {"id": "cozy", "name": "Cozy", "games": [
    {"id": 3552140, "low": 13.93, "why": "Run a video store. TCG Card Shop energy, but with tapes."},
    {"id": 2133760, "low": 11.99, "why": "Sell books out of a tiny shop by the sea."},
@@ -73,6 +93,23 @@
    {"id": 1931770, "low": 9.99, "why": "Decode made-up languages to climb a tower."},
    {"id": 646570, "low": 2.49, "why": "The deckbuilder most other deckbuilders copy."}
   ]},
+  {"id": "lego", "name": "LEGO", "games": [
+   {"id": 2215200, "low": 41.99, "why": "The new LEGO Batman, open Gotham and all."},
+   {"id": 249130, "low": 3.99, "why": "The LEGO one everybody loves."},
+   {"id": 647830, "low": 3.99, "why": "More LEGO heroes, pulled together from different times and places."},
+   {"id": 405310, "low": 3.99, "why": "The Avengers movies, but LEGO."},
+   {"package": 53403, "name": "LEGO Batman Trilogy", "why": "All three classic LEGO Batman games. Cheaper than buying any two of them on their own."},
+   {"id": 829110, "low": 3.99, "why": "Play as the bad guys and wreck a LEGO Gotham and Metropolis."},
+   {"id": 32440, "low": 4.99, "why": "The first six movies in LEGO, great on a couch."},
+   {"id": 32510, "low": 4.99, "why": "The Clone Wars show in LEGO, with big ground battles."},
+   {"id": 352400, "low": 3.99, "why": "Four movies of dinosaurs, and you can play as the dinosaurs."},
+   {"id": 818320, "low": 1.99, "why": "Both movies in LEGO, for two dollars."},
+   {"id": 578330, "low": 2.99, "why": "A goofy open-world cop game full of dad jokes."},
+   {"id": 214510, "low": 3.99, "why": "The whole trilogy in LEGO, walking to Mordor included."},
+   {"id": 311770, "low": 4.99, "why": "The first four Pirates movies in LEGO."},
+   {"id": 1538550, "low": 12.49, "max": 2, "why": "A small, sweet co-op trip for exactly two people."},
+   {"id": 1969370, "low": 23.99, "why": "A LEGO board game full of minigames, for the whole group."}
+  ]},
   {"id": "starwars", "name": "Star Wars", "games": [
    {"id": 2842040, "low": 13.99, "why": "Open-world scoundrel life with a very good little alien sidekick."},
    {"id": 2075800, "low": 34.99, "why": "Lead a squad through turn-based missions in the Clone Wars."},
@@ -80,15 +117,11 @@
    {"id": 32370, "low": 2.49, "why": "The classic RPG, and it runs on D&D-style dice rules."},
    {"id": 208580, "low": 2.49, "why": "The darker sequel, same dice rules."},
    {"id": 6000, "low": 2.49, "why": "Lead a squad of clone commandos."},
-   {"id": 32440, "low": 4.99, "why": "The first six movies in LEGO, great on a couch."},
    {"id": 32470, "low": 4.99, "why": "Command whole fleets and armies."}
   ]},
   {"id": "marvel", "name": "Marvel", "games": [
    {"id": 2651280, "low": 40.19, "why": "Swing around New York as both Spider-Men."},
    {"id": 2753970, "low": 17.99, "why": "A side-scrolling beat 'em up with a big roster of heroes, good in co-op."},
-   {"id": 249130, "low": 3.99, "why": "The LEGO one everybody loves."},
-   {"id": 647830, "low": 3.99, "why": "More LEGO heroes, pulled together from different times and places."},
-   {"id": 405310, "low": 3.99, "why": "The Avengers movies, but LEGO."},
    {"id": 2634890, "low": 15.99, "why": "Seven arcade classics in one, mostly the old Marvel vs. Capcom fighters."},
    {"id": 357190, "low": 4.99, "why": "Loud, fast 3v3 tag team fighting."}
   ]}
@@ -110,7 +143,6 @@
   "2076140": {"low": 8.99, "why": "Serve drinks to fantasy adventurers and hear their stories."},
   "2101390": {"low": 13.49, "why": "Cute, busy hidden object scenes."},
   "2114740": {"low": 7.49, "why": "Dark, gorgeous and hard. You have the first one waiting too."},
-  "2215200": {"low": 41.99, "why": "The new LEGO Batman, open Gotham and all."},
   "2215430": {"low": 29.99, "why": "A samurai story that looks like a painting."},
   "2322010": {"low": 35.99, "why": "The sequel, bigger and with more gods to upset."},
   "2358720": {"low": 41.99, "why": "Big boss fights straight out of Journey to the West."},
