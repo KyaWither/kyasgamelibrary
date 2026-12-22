@@ -18,3 +18,7 @@ Steam updates need a repository secret named `STEAM_API_KEY`. Get a key at https
 To update right away: **Actions → Update and publish → Run workflow**.
 
 Epic has no public way to read a library, so Epic games are added to `library.json` by hand.
+
+## The sale page
+
+`market.html` hangs game posters with today's Steam prices. `sale.mjs` refreshes `sale.json` every morning from `picks.json` (the hand-picked games) plus the public Steam wishlist. Games already in the library drop off by themselves. `market.html?wall=slop` shows only the friend slop wall.
