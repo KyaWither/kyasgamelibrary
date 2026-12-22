@@ -1,0 +1,89 @@
+{
+ "sections": [
+  {"id": "friends", "name": "With friends", "games": [
+   {"id": 548430, "low": 8.99, "why": "Four space dwarves, one cave, a lot of bugs. Loud co-op mining with your whole group."},
+   {"id": 850190, "low": 8.99, "why": "You're a goat. Your friends are goats. Nothing gets done."},
+   {"id": 3618030, "low": 3.44, "why": "Birdwatching with friends."},
+   {"id": 3097560, "low": 3.49, "why": "Bluffing games around a table with friends, where losing goes badly."},
+   {"id": 1054490, "low": 1.99, "why": "The cozy bird board game, playable online."},
+   {"id": 962130, "low": 15.99, "why": "Survival co-op where you're ant-sized in a backyard."},
+   {"id": 1172620, "low": 9.99, "why": "Sail a pirate ship together and argue about who steers."},
+   {"id": 477160, "low": 5.99, "why": "Wobbly little people doing co-op puzzles very badly."},
+   {"id": 582010, "low": 7.79, "why": "Hunt giant monsters together. Better reviewed than Wilds, which you already have."},
+   {"id": 1557740, "low": 2.39, "why": "Quick 1v1 duels where the loser picks an upgrade each round."},
+   {"id": 648800, "low": 9.99, "why": "Survive on a raft with friends and one very annoying shark."},
+   {"id": 1599600, "low": 1.99, "why": "Run a restaurant together and watch it all fall apart."},
+   {"id": 341800, "low": 1.49, "why": "One person sees the bomb, everyone else has the manual."}
+  ]},
+  {"id": "cozy", "name": "Cozy", "games": [
+   {"id": 3552140, "low": 13.93, "why": "Run a video store. TCG Card Shop energy, but with tapes."},
+   {"id": 2133760, "low": 11.99, "why": "Sell books out of a tiny shop by the sea."},
+   {"id": 1332010, "low": 14.99, "why": "You play an orange cat in a neon city. Basically Ivi."},
+   {"id": 1177980, "low": 12.49, "why": "A little lost cat, a big city, and plenty of hats."},
+   {"id": 1586800, "low": 9.99, "why": "A short, sweet adventure about playing pretend on an island."},
+   {"id": 2113850, "low": 4.79, "why": "A cute study buddy with music and timers, good for writing assignments."},
+   {"id": 1574580, "low": 3.99, "why": "Run a plant shop and solve an occult mystery on the side."},
+   {"id": 2185060, "low": 14.99, "why": "Build a museum and fill it with weird things."},
+   {"id": 2303350, "low": 4.99, "why": "Design stickers, pack orders, relax."},
+   {"id": 1307580, "low": 1.99, "why": "A tiny photo adventure you can finish in an evening."}
+  ]},
+  {"id": "dnd", "name": "For the D&D brain", "games": [
+   {"id": 435150, "low": 11.24, "why": "From the makers of Baldur's Gate 3, and you can play the whole thing in co-op."},
+   {"id": 2057760, "low": 14.99, "why": "A story RPG that plays like a tabletop campaign."},
+   {"id": 373420, "low": 3.99, "why": "The first Original Sin, also co-op."},
+   {"id": 2186680, "low": 12.49, "why": "A huge party RPG with turn-based fights, set in space."},
+   {"id": 527230, "low": 1.99, "why": "A co-op tabletop adventure, dice rolls and all."}
+  ]},
+  {"id": "solo", "name": "Just you", "games": [
+   {"id": 1092790, "low": 4.99, "why": "A creepy card game hiding a lot of secrets. Good if you liked Balatro and Blue Prince."},
+   {"id": 3314790, "low": 5.99, "why": "Balatro, but it's a slot machine that owns you."},
+   {"id": 3191030, "low": 2.24, "why": "A very silly numbers-go-up game."},
+   {"id": 2062430, "low": 7.49, "why": "Bouncing balls, giant pit, one more run."},
+   {"id": 1382070, "low": 6.24, "why": "Hold up a photo and walk into it. Great puzzles."},
+   {"id": 1703340, "low": 8.74, "why": "Funny, strange, and packed with secrets."},
+   {"id": 1989270, "low": 7.19, "why": "A horror story that changes with every choice you make."},
+   {"id": 501300, "low": 4.99, "why": "Short and beautiful, but sad."},
+   {"id": 1222140, "low": 3.99, "why": "A big branching story where your choices stick."},
+   {"id": 1677770, "low": 8.09, "why": "Look at a frozen crime scene and work out who did what."},
+   {"id": 1931770, "low": 9.99, "why": "Decode made-up languages to climb a tower."},
+   {"id": 646570, "low": 2.49, "why": "The deckbuilder most other deckbuilders copy."}
+  ]},
+  {"id": "starwars", "name": "Star Wars", "games": [
+   {"id": 2842040, "low": 13.99, "why": "Open-world scoundrel life with a very good little alien sidekick."},
+   {"id": 32370, "low": 2.49, "why": "The classic RPG, and it runs on D&D-style dice rules."},
+   {"id": 208580, "low": 2.49, "why": "The darker sequel, same dice rules."},
+   {"id": 6000, "low": 2.49, "why": "Lead a squad of clone commandos."},
+   {"id": 32440, "low": 4.99, "why": "The first six movies in LEGO, great on a couch."},
+   {"id": 32470, "low": 4.99, "why": "Command whole fleets and armies."}
+  ]}
+ ],
+ "wishlist": {
+  "477740": {"low": 2.99, "why": "Escape rooms wrapped in a very twisty story."},
+  "588650": {"low": 9.99, "why": "Fast, sharp castle runs where dying is the point."},
+  "686060": {"low": 20.99, "why": "Breed an army of cats and send them into battle."},
+  "1030300": {"low": 14.99, "why": "The big one everyone waited years for."},
+  "1295660": {"low": 34.99, "why": "The newest Civ, but the reviews are rough. You already have V and VI."},
+  "1593500": {"low": 19.99, "why": "Angry dad and his boy walk through Norse mythology."},
+  "1621690": {"low": 9.59, "why": "Mining, farming and building underground with friends."},
+  "1659420": {"low": 16.49, "why": "Two treasure-hunting adventures in one."},
+  "1687950": {"low": 11.99, "why": "Be a student by day and a phantom thief by night."},
+  "2161700": {"low": 17.99, "why": "A huge story RPG, one school year long."},
+  "1843760": {"low": 7.49, "why": "Tower defense where the path keeps growing."},
+  "1911610": {"low": 17.49, "why": "Fast co-op action runs for up to three."},
+  "2026820": {"low": 8.24, "why": "A deckbuilder with dice instead of cards."},
+  "2076140": {"low": 8.99, "why": "Serve drinks to fantasy adventurers and hear their stories."},
+  "2101390": {"low": 13.49, "why": "Cute, busy hidden object scenes."},
+  "2114740": {"low": 7.49, "why": "Dark, gorgeous and hard. You have the first one waiting too."},
+  "2215200": {"low": 41.99, "why": "The new LEGO Batman, open Gotham and all."},
+  "2215430": {"low": 29.99, "why": "A samurai story that looks like a painting."},
+  "2322010": {"low": 35.99, "why": "The sequel, bigger and with more gods to upset."},
+  "2358720": {"low": 41.99, "why": "Big boss fights straight out of Journey to the West."},
+  "2420660": {"low": 7.99, "why": "Short and gorgeous, about a girl and her wolf."},
+  "2581950": {"low": 3.99, "why": "A little fish tank to keep with friends."},
+  "2651280": {"low": 40.19, "why": "Swing around New York as both Spider-Men."},
+  "3156770": {"low": 27.99, "why": "A witch-hunting shooter with spells."},
+  "3370870": {"low": 4.39},
+  "3972320": {"low": 2.99},
+  "4618570": {"low": 6.99}
+ }
+}
