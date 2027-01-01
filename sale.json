@@ -1,4 +1,4 @@
-{"checked":1798739880,"sections":[{"id":"slop","name":"Friend slop"},
+{"checked":1798827575,"sections":[{"id":"slop","name":"Friend slop"},
 {"id":"friends","name":"More with friends"},
 {"id":"bundles","name":"Bundles"},
 {"id":"cozy","name":"Cozy"},
@@ -117,4 +117,5 @@
 {"id":4535880,"name":"Dice Have No Eyes","in":"wish","price":9.99,"full":9.99,"off":0,"wish":1794935657,"score":94,"pic":"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4535880/6f93a51f581a058cf8a574f67055c878b8fefdde/library_capsule.jpg?t=1795187456"},
 {"id":4618570,"name":"Booster Pack Heroes","in":"wish","price":6.99,"full":9.99,"off":30,"low":6.99,"ends":1799085600,"wish":1794935466,"score":94,"pic":"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4618570/ce7cf9d8a12a2077598876b0a5722c822de4ac60/library_capsule.jpg?t=1795508349"},
 {"id":4933500,"name":"Me and You","in":"wish","price":9.99,"full":9.99,"off":0,"wish":1795968687,"score":93,"pic":"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4933500/d898e5c3ca22b991d83adbac27a2e382ca3fea09/library_capsule.jpg?t=1796808537"},
-{"id":5322830,"name":"Dawnfire","in":"wish","price":null,"full":null,"off":0,"wish":1796968888,"soon":"Coming soon","pic":"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5322830/c5909ac9c88050ccb1530305632a0f3925dbd440/library_capsule.jpg?t=1797791274"}]}
+{"id":5322830,"name":"Dawnfire","in":"wish","price":null,"full":null,"off":0,"wish":1796968888,"soon":"Coming soon","pic":"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5322830/c5909ac9c88050ccb1530305632a0f3925dbd440/library_capsule.jpg?t=1797791274"},
+{"id":1809540,"name":"Nine Sols","in":"wish","price":14.99,"full":29.99,"off":50,"ends":1799085600,"wish":1798747021,"score":94,"pic":"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1809540/library_600x900.jpg?t=1782464830"}]}
